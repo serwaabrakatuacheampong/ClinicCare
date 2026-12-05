@@ -1,0 +1,14 @@
+CLINIC QUEUE MANAGEMENT SYSTEM - FIRST ADMIN FIX
+
+Changes made:
+1. Added admin_dashboard.php. It lists appointments from all patients, rather than filtering by the logged-in patient's ID.
+2. Updated login.php so users with role 'admin' are sent to admin_dashboard.php. Other roles continue to dashboard.php.
+3. Updated dashboard.php so an admin who opens the patient dashboard is redirected to admin_dashboard.php.
+4. Fixed staff_queue.php so the appointment ID is submitted with the status-update form. The previous form did not send appointment_id, so its update handler could not identify the appointment.
+5. Removed the old Arkesel config and SMS helper files from this working copy. A new SMS integration will be implemented separately from scratch. No API key is included.
+
+IMPORTANT:
+- The admin account must have users.role exactly equal to 'admin'.
+- Keep a backup of your current project folder and database before replacing files.
+- The database connection currently expects database name clinic_queue_db, MySQL user root, and an empty password in config/database.php. Change these if your local setup differs.
+- The SQL dump was not included, so the code has been syntax-checked but not run against your actual MySQL database. The project code expects the existing users and appointments columns used elsewhere in this project.
