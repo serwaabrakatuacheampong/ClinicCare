@@ -51,19 +51,19 @@ XAMPP – Local development environment.
 
 ##  🖥️ Application Preview
 ### Dashboard
-![ClinicCare Dashboard](./screenshot/dashboard.png)
+![ClinicCare Dashboard](dashboard.png)
 
 ### Appointment Booking
-![Appointment Booking](./screenshot/booking.png)
+![Appointment Booking](booking.png)
 
 ### Login Page
-![ClinicCare Login](./screenshot/Login.png)
+![ClinicCare Login](Login.png)
 
 ### Healthcare Services
-![Healthcare Services](./screenshot/services.png)
+![Healthcare Services](services.png)
 
 ### My Appointments
-![My Appointments](./screenshot/appointments.png)
+![My Appointments](appointments.png)
 
 
 ⚙️ Getting Started
