@@ -57,7 +57,7 @@ XAMPP – Local development environment.
 ![Appointment Booking](booking.png)
 
 ### Login Page
-![ClinicCare Login](Login.png)
+![ClinicCare Login](login.png)
 
 ### Healthcare Services
 ![Healthcare Services](services.png)
