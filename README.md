@@ -89,7 +89,7 @@ Configure the database connection in config/database.php.
 Run the application
 
 Open your browser and navigate to:
-http://localhost/Clinic_appointment_queue/
+http://localhost/Clinic_queue/
 
 🧪 Testing
 ClinicCare underwent functional and automated testing on selected system components.
