@@ -1,27 +1,43 @@
 <div align="center">
 🏥 CLINICCARE
-Book. Queue. Get Notified.
+
+  Book. Queue. Get Notified.
 
   Making Clinic Appointments and Patient Queue Management Simpler.
+
 A web-based clinic appointment and queue management system designed to improve the way patients book appointments and clinics organise patient queues.
 </div>
 
 
+
 💡 About ClinicCare
+
 Waiting in long queues and managing clinic appointments manually can be inconvenient for both patients and healthcare staff.
+
 ClinicCare was developed to address these challenges by providing a centralised platform for appointment booking and queue management.
+
 The system allows patients to create accounts, book appointments, obtain queue numbers and manage their appointment records through a simple web interface.
+
 Our goal is to make the clinic experience more organised, accessible and convenient.
+
 
 ✨ Key Features
 Feature Description
+
 👤 User Registration Allows patients to create accounts.
+
 🔐 User Authentication Provides login access to registered users.
+
 📅 Appointment Booking Enables patients to schedule clinic appointments.
+
 🎫 Queue Number Generation Generates queue numbers for appointments.
+
 📋 Appointment Management Allows patients to view and cancel eligible appointments.
+
 📊 Dashboard Provides an overview of appointment activities.
+
 🏥 Healthcare Services Displays available clinic services.
+
 💬 SMS Notifications Planned integration to support patient notifications.
 
 🛠️ Technology Stack
@@ -100,12 +116,12 @@ Team members shared responsibilities and rotated roles in accordance with the pr
 *Improve system security and performance.
 *Introduce additional patient and staff features.
 
+
 🙌 Acknowledgements
 We appreciate our lecturer and all team members for their guidance, cooperation and contributions throughout the development of ClinicCare.
 
 <div align="center">
 CLINICCARE
-  Better Organisation. Better Patient Experience.
-</div>
-Better Organisation. Better Patient Experience.
+  
+  Better Organisation. Better Patient Experience
 </div>
