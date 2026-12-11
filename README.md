@@ -49,8 +49,22 @@ CSS3 – Styling and presentation.
 Bootstrap – Responsive user interface.
 XAMPP – Local development environment.
 
-🖥️ Application Preview
-Screenshots of the application will be displayed here to demonstrate its interface and functionality.
+##  🖥️ Application Preview
+### Dashboard
+![ClinicCare Dashboard](./screenshot/dashboard.png)
+
+### Appointment Booking
+![Appointment Booking](./screenshot/booking.png)
+
+### Login Page
+![ClinicCare Login](./screenshot/Login.png)
+
+### Healthcare Services
+![Healthcare Services](./screenshot/services.png)
+
+### My Appointments
+![My Appointments](./screenshot/appointments.png)
+
 
 ⚙️ Getting Started
 Prerequisites
